@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/license-All%20Rights%20Reserved-red" alt="License" />
+<img src="https://img.shields.io/badge/license-MIT-blue" alt="License" />
 </p>
 
 > Practical Assignment 1 for the _Client-Side Web Programming_ course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026). Developed as a group project. Unofficial, non-commercial fan work, not affiliated with Capcom (see [Disclaimer](#disclaimer)).
@@ -126,7 +126,9 @@ The site is published with GitHub Pages: https://sofiaateixeiraa.github.io/Umbre
 
 ## License
 
-The source code of this project was written for a course assignment; all rights reserved by the authors. Third-party assets (images, icons, fonts, trademarks) belong to their respective owners and are subject to their own licenses.
+The source code of this project (HTML, CSS, and JavaScript) is released under the [MIT License](LICENSE).
+
+The MIT License does not cover the _Resident Evil_ and Umbrella Corporation names, logos, and imagery, which belong to Capcom Co., Ltd., or any other third-party assets (images, icons, fonts), which belong to their respective owners and are subject to their own licenses.
 
 ## Disclaimer
 
