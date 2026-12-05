@@ -13,9 +13,11 @@
 <img src="https://img.shields.io/badge/license-MIT-blue" alt="License" />
 </p>
 
-> Practical Assignment 1 for the _Client-Side Web Programming_ course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026). Developed as a group project. Unofficial, non-commercial fan work, not affiliated with Capcom (see [Disclaimer](#disclaimer)).
+> Practical Assignment 1 for the Client-Side Web Programming course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026).  
+> Developed as a group project.  
+> Unofficial, non-commercial fan work, not affiliated with Capcom (see [Disclaimer](#disclaimer)).
 
-**Live site:** https://sofiaateixeiraa.github.io/Umbrella-Corporation-Site/
+**Live site:** https://sofiaateixeiraa.github.io/umbrella-corporation-site/
 
 ## Screenshots
 
@@ -111,11 +113,9 @@ The site is published with GitHub Pages: https://sofiaateixeiraa.github.io/Umbre
 
 ## Team
 
-| Name            | Responsibilities               |
-| --------------- | ------------------------------ |
-| Sofia Teixeira  | `equipa.html`, `projetos.html` |
-| Gonçalo Pereira | `sobre.html`, `contacto.html`  |
-| Both            | `index.html`, `style.css`      |
+- [Sofia Teixeira](https://github.com/sofiaateixeiraa): Team and Projects pages (`equipa.html`, `projetos.html`)
+- [Gonçalo Pereira](https://github.com/Yatate): About and Contact pages (`sobre.html`, `contacto.html`)
+- Both: Home page and shared stylesheet (`index.html`, `style.css`)
 
 ## Acknowledgements
 
